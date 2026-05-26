@@ -1,5 +1,5 @@
 
-# 🚀 The lie_kg Hub
+# 🚀 lie_kg Hub
 
 **All-in-One Installer Script**
 
@@ -8,9 +8,9 @@
 
 ---
 
-## 🔧 What is The lie_kg Hub?
+## 🔧 What is lie_kg Hub?
 
-**The lie_kg Hub** is an **all-in-one installation script** designed to simplify server setup.
+**lie_kg Hub** is an **all-in-one installation script** designed to simplify server setup.
 Panels, services, configs — sab kuch ek hi command me.
 Perfect for devs, hosters, and late-night sysadmins running on coffee ☕.
 
