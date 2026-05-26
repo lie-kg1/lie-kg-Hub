@@ -20,9 +20,7 @@ Perfect for devs, hosters, and late-night sysadmins running on coffee ☕.
 
 Run this command as **root** or with **sudo**:
 
-```bash
-soon
-```
+```SOON```
 
 That’s it.
 No copy-paste drama. No dependency headache.
