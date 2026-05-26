@@ -19,7 +19,6 @@ Perfect for devs, hosters, and late-night sysadmins running on coffee ☕.
 ## ⚡ One-Line Installation
 
 Run this command as **root** or with **sudo**:
-
 ```SOON```
 
 That’s it.
